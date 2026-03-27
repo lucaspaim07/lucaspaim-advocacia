@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucas Paim Advocacia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: white;
+  background: #0b0b0b;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+nav h2 {
+  color: #d4af37;
+  font-family: 'Playfair Display', serif;
+}
+
+nav a {
+  color: white;
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+              url('fundo.jpg') center/cover no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* LOGO */
+.logo {
+  width: 380px;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease-in-out;
+  filter: drop-shadow(0 0 20px rgba(0,0,0,0.9));
+}
+
+/* TEXTOS */
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  color: #d4af37;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+/* BOTÃO */
+.btn {
+  margin-top: 30px;
+  background: linear-gradient(45deg, #d4af37, #b8962e);
+  padding: 15px 35px;
+  border-radius: 40px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* SEÇÕES */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  color: #d4af37;
+  margin-bottom: 40px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(212,175,55,0.2);
+  padding: 30px;
+  width: 280px;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border: 1px solid #d4af37;
+}
+
+.card h3 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+/* SOBRE */
+.sobre {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* WHATS FLOAT */
+.whatsapp-fixo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* RESPONSIVO */
+@media(max-width: 768px) {
+  nav {
+    padding: 15px;
+  }
+
+  .logo {
+    width: 260px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>Lucas Paim</h2>
+  <div>
+    <a href="#">Início</a>
+    <a href="#areas">Áreas</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="logo.png" class="logo">
+
+  <h1>Advocacia de Alto Padrão</h1>
+  <p>Defesa estratégica e atendimento personalizado</p>
+
+  <a href="https://wa.me/557194057507" class="btn">Fale pelo WhatsApp</a>
+</section>
+
+<!-- ÁREAS -->
+<section class="section" id="areas">
+  <h2>Áreas de Atuação</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Consumidor</h3>
+      <p>Problemas com bancos, cobranças abusivas e negativação indevida.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cível</h3>
+      <p>Indenizações, contratos e responsabilidade civil.</p>
+    </div>
+
+    <div class="card">
+      <h3>Trabalhista</h3>
+      <p>Defesa dos direitos do trabalhador e ações judiciais.</p>
+    </div>
+
+    <div class="card">
+      <h3>Consultoria</h3>
+      <p>Orientação jurídica preventiva e estratégica.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+  <h2>Sobre o Escritório</h2>
+  <p class="sobre">
+    O escritório Lucas Paim Advocacia atua com excelência na defesa dos interesses de seus clientes,
+    oferecendo soluções jurídicas eficazes, atendimento personalizado e atuação estratégica.
+  </p>
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato">
+  <h2>Contato</h2>
+  <a href="https://wa.me/557194057507" class="btn">Iniciar Atendimento</a>
+</section>
+
+<!-- WHATS FIXO -->
+<a href="https://wa.me/557194057507" class="whatsapp-fixo">💬</a>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Lucas Paim Advocacia
+</footer>
+
+</body>
+</html>
